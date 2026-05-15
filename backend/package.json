@@ -1,0 +1,16 @@
+{
+  "name": "insurance-policy-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Insurance Policy System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node ./node_modules/nodemon/bin/nodemon.js server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mongoose": "^9.4.1",
+    "nodemon": "^3.1.4"
+  }
+}
